@@ -1,4 +1,4 @@
-agno==0.1.2
+agno==2.6.6
 streamlit>=1.41.1
 nest_asyncio>=1.6.0
 anthropic>=0.8.0
